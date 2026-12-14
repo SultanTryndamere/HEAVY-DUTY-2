@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HD II · Heavy Duty II</title>
+<meta name="description" content="Rutina Heavy Duty II de 5 días con especialización en glúteos. Funciona sin conexión.">
+<meta name="theme-color" content="#0B0B0B">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="HD II">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="cab">
+  <a class="marca" href="#/inicio" aria-label="HD II, Heavy Duty II. Ir al inicio">
+    <span class="marca-hd">HD</span><span class="marca-ii">II</span>
+  </a>
+  <a id="estado-offline" class="estado" href="#/ajustes" data-estado="verificando">
+    <span class="estado-punto" aria-hidden="true"></span>
+    <span id="estado-texto">Comprobando…</span>
+  </a>
+</header>
+
+<main id="contenido" tabindex="-1">
+  <p class="vacio" id="cargando">Cargando rutina…</p>
+  <noscript><p class="vacio">Esta app necesita JavaScript para funcionar.</p></noscript>
+</main>
+
+<div id="pildora" class="pildora" hidden></div>
+
+<nav class="nav" aria-label="Principal">
+  <ul>
+    <li>
+      <a href="#/inicio" data-nav="inicio">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+        <span>Inicio</span>
+      </a>
+    </li>
+    <li>
+      <a href="#/rutina" data-nav="rutina">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M6.5 7v10M3.5 9.5v5M17.5 7v10M20.5 9.5v5M6.5 12h11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        <span>Rutina</span>
+      </a>
+    </li>
+    <li>
+      <a href="#/historial" data-nav="historial">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>Historial</span>
+      </a>
+    </li>
+    <li>
+      <a href="#/ajustes" data-nav="ajustes">
+        <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 7h9M19 7h1M4 17h1M11 17h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="8" cy="17" r="2.4" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <span>Ajustes</span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+<div id="avisos" class="avisos" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<dialog id="dlg-ficha" class="ficha"></dialog>
+<dialog id="dlg-confirmar" class="dlg"></dialog>
+
+<script src="rutas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

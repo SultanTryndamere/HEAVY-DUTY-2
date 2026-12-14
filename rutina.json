@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "nombre": "Heavy Duty II – 5 días",
+  "subtitulo": "Especialización en glúteos",
+  "idioma": "es-MX",
+  "unidadPeso": "kg",
+  "nota": "Adaptación híbrida de Heavy Duty e hipertrofia convencional. Las imágenes son ilustrativas; la técnica escrita prevalece.",
+  "ejercicios": {
+    "hip_thrust": {
+      "nombre": "Hip Thrust con barra",
+      "imagen": "imagenes/hip_thrust.png",
+      "musculos": "Glúteo mayor",
+      "tecnica": "Apoya la espalda alta en el banco; eleva la cadera sin arquear la zona lumbar. Pausa 1–2 s arriba.",
+      "prioridadGluteos": true,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "sentadilla_profunda": {
+      "nombre": "Sentadilla profunda",
+      "imagen": "imagenes/sentadilla_profunda.png",
+      "musculos": "Glúteos y cuádriceps",
+      "tecnica": "Baja hasta una profundidad cómoda y controlada; mantén los pies firmes y las rodillas alineadas.",
+      "prioridadGluteos": true,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "abduccion_cadera": {
+      "nombre": "Abducción de cadera",
+      "imagen": "imagenes/abduccion_cadera.png",
+      "musculos": "Glúteo medio y menor",
+      "tecnica": "Abre las piernas contra las almohadillas sin balancear el torso. Regresa lentamente.",
+      "prioridadGluteos": true,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "press_pecho_maquina": {
+      "nombre": "Press de pecho en máquina",
+      "imagen": "imagenes/press_pecho_maquina.png",
+      "musculos": "Pectoral mayor",
+      "tecnica": "Ajusta las manijas a la altura del pecho; apoya la espalda y empuja sin rebotes.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "jalon_pecho": {
+      "nombre": "Jalón al pecho",
+      "imagen": "imagenes/jalon_pecho.png",
+      "musculos": "Dorsal ancho y bíceps",
+      "tecnica": "Lleva la barra por delante de la cabeza hacia la parte alta del pecho. No tires detrás del cuello.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "elevaciones_laterales": {
+      "nombre": "Elevaciones laterales",
+      "imagen": "imagenes/elevaciones_laterales.png",
+      "musculos": "Deltoide lateral",
+      "tecnica": "Eleva las mancuernas hacia los lados con ligera flexión de codos, sin balancearte.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "pantorrillas": {
+      "nombre": "Elevación de pantorrillas",
+      "imagen": "imagenes/pantorrillas.png",
+      "musculos": "Gemelos y sóleo",
+      "tecnica": "Eleva los talones y desciende lentamente. Utiliza apoyo estable y evita rebotes.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "press_inclinado": {
+      "nombre": "Press inclinado con mancuernas",
+      "imagen": "imagenes/press_inclinado.png",
+      "musculos": "Pectoral superior",
+      "tecnica": "Usa un banco inclinado; baja con control y empuja las mancuernas sobre el pecho.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "pec_deck": {
+      "nombre": "Pec Deck",
+      "imagen": "imagenes/pec_deck.png",
+      "musculos": "Pectoral mayor",
+      "tecnica": "Junta los brazos frente al pecho y vuelve sin forzar el estiramiento del hombro.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "press_militar": {
+      "nombre": "Press militar sentado",
+      "imagen": "imagenes/press_militar.png",
+      "musculos": "Deltoides y tríceps",
+      "tecnica": "Apoya la espalda; empuja las mancuernas por encima de la cabeza sin arquear la zona lumbar.",
+      "prioridadGluteos": false,
+      "tipoImagen": "original individual",
+      "advertenciaImagen": null
+    },
+    "triceps_polea": {
+      "nombre": "Extensión de tríceps en polea",
+      "imagen": "imagenes/triceps_polea.png",
+      "musculos": "Tríceps",
+      "tecnica": "Con barra recta, mantén los codos junto al torso y extiéndelos hacia abajo.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "triceps_sobre_cabeza": {
+      "nombre": "Extensión de tríceps sobre cabeza",
+      "imagen": "imagenes/triceps_sobre_cabeza.png",
+      "musculos": "Tríceps",
+      "tecnica": "Con cuerda en polea, flexiona los codos detrás de la cabeza y extiéndelos sin arquear la espalda.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "remo_sentado": {
+      "nombre": "Remo sentado en polea",
+      "imagen": "imagenes/remo_sentado.png",
+      "musculos": "Dorsales y espalda media",
+      "tecnica": "Tira del agarre hacia el abdomen manteniendo el torso estable; regresa controladamente.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "pullover_polea": {
+      "nombre": "Pullover en polea",
+      "imagen": "imagenes/pullover_polea.png",
+      "musculos": "Dorsal ancho",
+      "tecnica": "Con los codos ligeramente flexionados, lleva el agarre en arco hasta los muslos.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "face_pull": {
+      "nombre": "Face Pull",
+      "imagen": "imagenes/face_pull.png",
+      "musculos": "Deltoide posterior y espalda alta",
+      "tecnica": "Tira de la cuerda hacia la cara, separando los extremos, con codos abiertos.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "curl_barra_z": {
+      "nombre": "Curl de bíceps con barra Z",
+      "imagen": "imagenes/curl_barra_z.png",
+      "musculos": "Bíceps",
+      "tecnica": "Flexiona los codos sin balancear el torso y controla el descenso.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "curl_martillo": {
+      "nombre": "Curl martillo",
+      "imagen": "imagenes/curl_martillo.png",
+      "musculos": "Braquial y braquiorradial",
+      "tecnica": "Mantén las palmas enfrentadas y flexiona los codos sin impulso.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "crunch_abdominal": {
+      "nombre": "Crunch abdominal",
+      "imagen": "imagenes/crunch_abdominal.png",
+      "musculos": "Recto abdominal",
+      "tecnica": "Eleva los hombros del suelo contrayendo el abdomen; no tires del cuello.",
+      "prioridadGluteos": false,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "peso_muerto_rumano": {
+      "nombre": "Peso muerto rumano",
+      "imagen": "imagenes/peso_muerto_rumano.png",
+      "musculos": "Glúteo mayor e isquiotibiales",
+      "tecnica": "Lleva la cadera atrás con rodillas ligeramente flexionadas y la barra cerca del cuerpo.",
+      "prioridadGluteos": true,
+      "tipoImagen": "recorte de ficha generada",
+      "advertenciaImagen": null
+    },
+    "prensa_pies_altos": {
+      "nombre": "Prensa con pies altos",
+      "imagen": "imagenes/prensa_pies_altos.png",
+      "musculos": "Glúteos y cuádriceps",
+      "tecnica": "Coloca los pies en la zona alta de la plataforma, totalmente apoyados. Baja sin despegar la pelvis; evita bloquear las rodillas.",
+      "prioridadGluteos": true,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    },
+    "curl_femoral": {
+      "nombre": "Curl femoral",
+      "imagen": "imagenes/curl_femoral.png",
+      "musculos": "Isquiotibiales",
+      "tecnica": "Flexiona las rodillas contra el rodillo de la máquina manteniendo la cadera estable. Regresa lentamente.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    },
+    "remo_apoyo_pecho": {
+      "nombre": "Remo con apoyo de pecho",
+      "imagen": "imagenes/remo_apoyo_pecho.png",
+      "musculos": "Dorsales, romboides y trapecio medio",
+      "tecnica": "Apoya el pecho en el soporte del banco o máquina; lleva los codos hacia atrás sin despegar el pecho.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": "Comprueba que el pecho se mantenga apoyado; la imagen es orientativa."
+    },
+    "jalon_neutro": {
+      "nombre": "Jalón con agarre neutro",
+      "imagen": "imagenes/jalon_neutro.png",
+      "musculos": "Dorsal ancho y bíceps",
+      "tecnica": "Usa un agarre con las palmas enfrentadas; tira hacia la parte alta del pecho, no detrás de la cabeza.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": "La ilustración puede no mostrar el agarre neutro exacto; usa las palmas enfrentadas."
+    },
+    "aperturas_posteriores": {
+      "nombre": "Aperturas posteriores",
+      "imagen": "imagenes/aperturas_posteriores.png",
+      "musculos": "Deltoide posterior",
+      "tecnica": "En máquina inversa o polea, abre los brazos hacia los lados con ligera flexión de codos y torso estable.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    },
+    "curl_predicador": {
+      "nombre": "Curl de bíceps predicador",
+      "imagen": "imagenes/curl_predicador.png",
+      "musculos": "Bíceps",
+      "tecnica": "Apoya la parte posterior de los brazos en el banco predicador y flexiona los codos sin levantar los hombros.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    },
+    "triceps_cuerda": {
+      "nombre": "Tríceps con cuerda",
+      "imagen": "imagenes/triceps_cuerda.png",
+      "musculos": "Tríceps",
+      "tecnica": "Usa una cuerda en polea alta, codos junto al cuerpo; extiende hacia abajo y separa ligeramente los extremos.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    },
+    "crunch_polea": {
+      "nombre": "Crunch en polea",
+      "imagen": "imagenes/crunch_polea.png",
+      "musculos": "Recto abdominal",
+      "tecnica": "De rodillas con cuerda junto a la cabeza, flexiona el tronco contrayendo el abdomen; no tires con los brazos.",
+      "prioridadGluteos": false,
+      "tipoImagen": "referencia visual de lámina generada, resolución inferior",
+      "advertenciaImagen": null
+    }
+  },
+  "dias": [
+    {
+      "id": "lunes",
+      "nombre": "Lunes",
+      "enfoque": "Full Body A – Glúteos y fuerza",
+      "ejercicios": [
+        {
+          "id": "hip_thrust",
+          "series": 3,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 180
+        },
+        {
+          "id": "sentadilla_profunda",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 10,
+          "rir": "1–2",
+          "descansoSegundos": 180
+        },
+        {
+          "id": "abduccion_cadera",
+          "series": 2,
+          "repeticionesMin": 15,
+          "repeticionesMax": 20,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "press_pecho_maquina",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "jalon_pecho",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "elevaciones_laterales",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 15,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "pantorrillas",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 20,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        }
+      ]
+    },
+    {
+      "id": "martes",
+      "nombre": "Martes",
+      "enfoque": "Push – Pecho, hombros y tríceps",
+      "ejercicios": [
+        {
+          "id": "press_inclinado",
+          "series": 3,
+          "repeticionesMin": 6,
+          "repeticionesMax": 10,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "pec_deck",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "press_militar",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 10,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "elevaciones_laterales",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 15,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "triceps_polea",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "triceps_sobre_cabeza",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        }
+      ]
+    },
+    {
+      "id": "miercoles",
+      "nombre": "Miércoles",
+      "enfoque": "Pull – Espalda, bíceps y abdomen",
+      "ejercicios": [
+        {
+          "id": "jalon_pecho",
+          "series": 3,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "remo_sentado",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "pullover_polea",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "face_pull",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 15,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "curl_barra_z",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "curl_martillo",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "crunch_abdominal",
+          "series": 2,
+          "repeticionesMin": 15,
+          "repeticionesMax": 20,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        }
+      ]
+    },
+    {
+      "id": "jueves",
+      "nombre": "Jueves",
+      "enfoque": "Full Body B – Glúteos y femorales",
+      "ejercicios": [
+        {
+          "id": "hip_thrust",
+          "series": 3,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 180
+        },
+        {
+          "id": "peso_muerto_rumano",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 10,
+          "rir": "1–2",
+          "descansoSegundos": 180
+        },
+        {
+          "id": "prensa_pies_altos",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 180
+        },
+        {
+          "id": "curl_femoral",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "press_pecho_maquina",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "remo_apoyo_pecho",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "pantorrillas",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 20,
+          "rir": "1–2",
+          "descansoSegundos": 120
+        }
+      ]
+    },
+    {
+      "id": "viernes",
+      "nombre": "Viernes",
+      "enfoque": "Tren superior y accesorios",
+      "ejercicios": [
+        {
+          "id": "press_pecho_maquina",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "jalon_neutro",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "elevaciones_laterales",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 15,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "aperturas_posteriores",
+          "series": 2,
+          "repeticionesMin": 12,
+          "repeticionesMax": 15,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "curl_predicador",
+          "series": 2,
+          "repeticionesMin": 8,
+          "repeticionesMax": 12,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "triceps_cuerda",
+          "series": 2,
+          "repeticionesMin": 10,
+          "repeticionesMax": 12,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        },
+        {
+          "id": "crunch_polea",
+          "series": 2,
+          "repeticionesMin": 15,
+          "repeticionesMax": 20,
+          "rir": "2–3",
+          "descansoSegundos": 120
+        }
+      ]
+    },
+    {
+      "id": "sabado",
+      "nombre": "Sábado",
+      "enfoque": "Descanso",
+      "ejercicios": []
+    },
+    {
+      "id": "domingo",
+      "nombre": "Domingo",
+      "enfoque": "Descanso",
+      "ejercicios": []
+    }
+  ]
+}

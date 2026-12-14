@@ -1,0 +1,12 @@
+{
+  "background": "#0B0B0B",
+  "surface": "#171717",
+  "surfaceRaised": "#222222",
+  "border": "#363636",
+  "primary": "#C91624",
+  "accent": "#FF4B53",
+  "text": "#FFFFFF",
+  "muted": "#B3B3B3",
+  "onPrimary": "#FFFFFF",
+  "completed": "#FFFFFF"
+}

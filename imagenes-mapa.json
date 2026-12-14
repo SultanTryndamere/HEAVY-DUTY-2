@@ -1,0 +1,357 @@
+{
+  "reglaWeb": "{id}.webp",
+  "reglaMini": "mini-{id}.webp",
+  "imagenes": {
+    "hip_thrust": {
+      "original": "originales/imagenes/hip_thrust.png",
+      "originalSha256": "75885463e4b294e8b487b9d57b1af33ad4b1a616c497b65b5c7aef0962a92a3b",
+      "originalBytes": 2385721,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "hip_thrust.webp",
+      "webBytes": 203510,
+      "mini": "mini-hip_thrust.webp",
+      "miniBytes": 11026
+    },
+    "sentadilla_profunda": {
+      "original": "originales/imagenes/sentadilla_profunda.png",
+      "originalSha256": "79155b55eddd06a632a6882579565036091c9b9ce078968e6dbd12c1d02fcc79",
+      "originalBytes": 2295845,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "sentadilla_profunda.webp",
+      "webBytes": 167706,
+      "mini": "mini-sentadilla_profunda.webp",
+      "miniBytes": 10590
+    },
+    "abduccion_cadera": {
+      "original": "originales/imagenes/abduccion_cadera.png",
+      "originalSha256": "d7c07e9ded16ad62666e8c0ad08b6653aef4adbbcdc0b44b65c494fb8c980071",
+      "originalBytes": 2235656,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "abduccion_cadera.webp",
+      "webBytes": 149786,
+      "mini": "mini-abduccion_cadera.webp",
+      "miniBytes": 9528
+    },
+    "press_pecho_maquina": {
+      "original": "originales/imagenes/press_pecho_maquina.png",
+      "originalSha256": "22f1f6e6b7ffdea7409b61ae6fae75ef6b99d8cb73909fc2462d75987f55e80a",
+      "originalBytes": 2394549,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "press_pecho_maquina.webp",
+      "webBytes": 193072,
+      "mini": "mini-press_pecho_maquina.webp",
+      "miniBytes": 10670
+    },
+    "jalon_pecho": {
+      "original": "originales/imagenes/jalon_pecho.png",
+      "originalSha256": "b5246b6d68b5cdf0c15f336c6f6caba927dfb08aba4472ff0fe589a9b7ca0521",
+      "originalBytes": 2254418,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "jalon_pecho.webp",
+      "webBytes": 161032,
+      "mini": "mini-jalon_pecho.webp",
+      "miniBytes": 11042
+    },
+    "elevaciones_laterales": {
+      "original": "originales/imagenes/elevaciones_laterales.png",
+      "originalSha256": "99b64fc1a2b832c761c524a6519c0a83197e653c60eaeb14afcc4b49f76f882a",
+      "originalBytes": 2233052,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "elevaciones_laterales.webp",
+      "webBytes": 159558,
+      "mini": "mini-elevaciones_laterales.webp",
+      "miniBytes": 10538
+    },
+    "pantorrillas": {
+      "original": "originales/imagenes/pantorrillas.png",
+      "originalSha256": "faf7604986d067ac572a53b41a2fa6868f9de08af8cda6ab892e539905141f2e",
+      "originalBytes": 2345619,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "pantorrillas.webp",
+      "webBytes": 175004,
+      "mini": "mini-pantorrillas.webp",
+      "miniBytes": 11060
+    },
+    "press_inclinado": {
+      "original": "originales/imagenes/press_inclinado.png",
+      "originalSha256": "9f4c2ec3fecf4a0f010a55495b92d5366b437c5efacaae5322c3e073e2146f50",
+      "originalBytes": 2484167,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "press_inclinado.webp",
+      "webBytes": 198532,
+      "mini": "mini-press_inclinado.webp",
+      "miniBytes": 12408
+    },
+    "pec_deck": {
+      "original": "originales/imagenes/pec_deck.png",
+      "originalSha256": "455361d0085c86e3d3344439ce0a6b39590bb2223be26adad28264d8a25287ca",
+      "originalBytes": 2400600,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "pec_deck.webp",
+      "webBytes": 170568,
+      "mini": "mini-pec_deck.webp",
+      "miniBytes": 10314
+    },
+    "press_militar": {
+      "original": "originales/imagenes/press_militar.png",
+      "originalSha256": "1f4f02697ad15b845c43a5fd92fd78d3e0d1fc98e8770ede9a907a233b73e2d8",
+      "originalBytes": 2276139,
+      "originalPx": [
+        1122,
+        1402
+      ],
+      "web": "press_militar.webp",
+      "webBytes": 170744,
+      "mini": "mini-press_militar.webp",
+      "miniBytes": 10810
+    },
+    "triceps_polea": {
+      "original": "originales/imagenes/triceps_polea.png",
+      "originalSha256": "1c11c9ccff2d7eff0d2187331cd4e8278e42b5fbe306062494f9d3f57d58dd91",
+      "originalBytes": 221958,
+      "originalPx": [
+        509,
+        332
+      ],
+      "web": "triceps_polea.webp",
+      "webBytes": 25802,
+      "mini": "mini-triceps_polea.webp",
+      "miniBytes": 8334
+    },
+    "triceps_sobre_cabeza": {
+      "original": "originales/imagenes/triceps_sobre_cabeza.png",
+      "originalSha256": "a9207703d54615263fd7507ff91ed7dd30f8bf3d0c0ab4d1c3501fcd8c6a90ec",
+      "originalBytes": 224302,
+      "originalPx": [
+        508,
+        332
+      ],
+      "web": "triceps_sobre_cabeza.webp",
+      "webBytes": 26818,
+      "mini": "mini-triceps_sobre_cabeza.webp",
+      "miniBytes": 8326
+    },
+    "remo_sentado": {
+      "original": "originales/imagenes/remo_sentado.png",
+      "originalSha256": "811c96b71c9d72d3f669e44a313115a52d26791b4779372e41d9ee667ca76bef",
+      "originalBytes": 229501,
+      "originalPx": [
+        506,
+        332
+      ],
+      "web": "remo_sentado.webp",
+      "webBytes": 27430,
+      "mini": "mini-remo_sentado.webp",
+      "miniBytes": 8302
+    },
+    "pullover_polea": {
+      "original": "originales/imagenes/pullover_polea.png",
+      "originalSha256": "3957c5a2cc9355890668a0cff5103a55b170974d8bd634322473a494b0769e00",
+      "originalBytes": 221639,
+      "originalPx": [
+        509,
+        317
+      ],
+      "web": "pullover_polea.webp",
+      "webBytes": 26784,
+      "mini": "mini-pullover_polea.webp",
+      "miniBytes": 8306
+    },
+    "face_pull": {
+      "original": "originales/imagenes/face_pull.png",
+      "originalSha256": "62703541ff2913e2bf7b2239a9f3a0df1cfd66a49a8fbc10b8462b2b65babc84",
+      "originalBytes": 220767,
+      "originalPx": [
+        508,
+        317
+      ],
+      "web": "face_pull.webp",
+      "webBytes": 26878,
+      "mini": "mini-face_pull.webp",
+      "miniBytes": 7730
+    },
+    "curl_barra_z": {
+      "original": "originales/imagenes/curl_barra_z.png",
+      "originalSha256": "91d8f461593b7853f7e028b4c9008b2f56208d7aa8f040cd163066155b5b170a",
+      "originalBytes": 215953,
+      "originalPx": [
+        506,
+        317
+      ],
+      "web": "curl_barra_z.webp",
+      "webBytes": 25020,
+      "mini": "mini-curl_barra_z.webp",
+      "miniBytes": 7900
+    },
+    "curl_martillo": {
+      "original": "originales/imagenes/curl_martillo.png",
+      "originalSha256": "47677277ac2802899ef9af795a2d550ba53657762deccaf38317db2e93e9927b",
+      "originalBytes": 241473,
+      "originalPx": [
+        509,
+        360
+      ],
+      "web": "curl_martillo.webp",
+      "webBytes": 27186,
+      "mini": "mini-curl_martillo.webp",
+      "miniBytes": 7952
+    },
+    "crunch_abdominal": {
+      "original": "originales/imagenes/crunch_abdominal.png",
+      "originalSha256": "7d6887accc84fbc74c336be06111bc604379e2aa53e8991ae5ea79eefdd3e6d7",
+      "originalBytes": 245471,
+      "originalPx": [
+        508,
+        360
+      ],
+      "web": "crunch_abdominal.webp",
+      "webBytes": 27164,
+      "mini": "mini-crunch_abdominal.webp",
+      "miniBytes": 7220
+    },
+    "peso_muerto_rumano": {
+      "original": "originales/imagenes/peso_muerto_rumano.png",
+      "originalSha256": "0e02de08e2a300538193c23ab86127bb3165911e8af0b84dab29254e20268a24",
+      "originalBytes": 256647,
+      "originalPx": [
+        506,
+        360
+      ],
+      "web": "peso_muerto_rumano.webp",
+      "webBytes": 29662,
+      "mini": "mini-peso_muerto_rumano.webp",
+      "miniBytes": 8136
+    },
+    "prensa_pies_altos": {
+      "original": "originales/imagenes/prensa_pies_altos.png",
+      "originalSha256": "e51f93fb2ee09e926f9f8fb06bbfe4c6fa2330d53a06682cace0554078341eb2",
+      "originalBytes": 135355,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "prensa_pies_altos.webp",
+      "webBytes": 27546,
+      "mini": "mini-prensa_pies_altos.webp",
+      "miniBytes": 5268
+    },
+    "curl_femoral": {
+      "original": "originales/imagenes/curl_femoral.png",
+      "originalSha256": "087db03051c2d7a735ccedf68581c5217ebda10b0f3c0b35c8babd90ffe42481",
+      "originalBytes": 113044,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "curl_femoral.webp",
+      "webBytes": 21404,
+      "mini": "mini-curl_femoral.webp",
+      "miniBytes": 4112
+    },
+    "remo_apoyo_pecho": {
+      "original": "originales/imagenes/remo_apoyo_pecho.png",
+      "originalSha256": "2801f9a81fe8e756653483b9256b1707e96113f2077c14f2584e80b681b9ee43",
+      "originalBytes": 136359,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "remo_apoyo_pecho.webp",
+      "webBytes": 27876,
+      "mini": "mini-remo_apoyo_pecho.webp",
+      "miniBytes": 5238
+    },
+    "jalon_neutro": {
+      "original": "originales/imagenes/jalon_neutro.png",
+      "originalSha256": "0b2bcda52d9183b22de5d60a9d644afe2ea40f6630474e6d3f1525836e00d75e",
+      "originalBytes": 147931,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "jalon_neutro.webp",
+      "webBytes": 27340,
+      "mini": "mini-jalon_neutro.webp",
+      "miniBytes": 5358
+    },
+    "aperturas_posteriores": {
+      "original": "originales/imagenes/aperturas_posteriores.png",
+      "originalSha256": "0979b65e06ebd57d808785275ac09dfd4d432c41dfc97f70b614653d8ebd910a",
+      "originalBytes": 129726,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "aperturas_posteriores.webp",
+      "webBytes": 25520,
+      "mini": "mini-aperturas_posteriores.webp",
+      "miniBytes": 4936
+    },
+    "curl_predicador": {
+      "original": "originales/imagenes/curl_predicador.png",
+      "originalSha256": "ba560dd1fde8ae8334ee8a68c52657afc0b5e1726e9d28147370adf1a7977ac0",
+      "originalBytes": 86654,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "curl_predicador.webp",
+      "webBytes": 21450,
+      "mini": "mini-curl_predicador.webp",
+      "miniBytes": 4150
+    },
+    "triceps_cuerda": {
+      "original": "originales/imagenes/triceps_cuerda.png",
+      "originalSha256": "01b0123974f81103e3429cd7eac0a09b602dd5504c0a2802e1437d0360131ab9",
+      "originalBytes": 75082,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "triceps_cuerda.webp",
+      "webBytes": 19672,
+      "mini": "mini-triceps_cuerda.webp",
+      "miniBytes": 3650
+    },
+    "crunch_polea": {
+      "original": "originales/imagenes/crunch_polea.png",
+      "originalSha256": "fb0db62ffb3e5f6dcde97f3063fffa01c085a5a1754c5c5496f873ded2e0705b",
+      "originalBytes": 139181,
+      "originalPx": [
+        760,
+        680
+      ],
+      "web": "crunch_polea.webp",
+      "webBytes": 24426,
+      "mini": "mini-crunch_polea.webp",
+      "miniBytes": 4862
+    }
+  }
+}
